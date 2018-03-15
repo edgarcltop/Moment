@@ -6,11 +6,16 @@ import Schema from './App.js'
 
 import {combineReducers, createStore , applyMiddleware} from 'redux'
 
-const store = Model.getStore(window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__());
 
-render(
-  <Provider store={store} className="wrapper">
-    <Schema />
-  </Provider>,
-  document.getElementById('root')
-)
+module.exports = {
+  Model: Model,
+  Component: Schema
+};
+// const store = Model.getStore(window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__());
+
+// render(
+//   <Provider store={store} className="wrapper">
+//     <Schema />
+//   </Provider>,
+//   document.getElementById('root')
+// )

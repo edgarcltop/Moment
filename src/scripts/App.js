@@ -15,6 +15,7 @@ import {
 const FormItem = Form.Item;
 const Option = Select.Option;
 const { TextArea } = Input;
+import './index.css'
 import AceEditor from './components/AceEditor/AceEditor.js';
 import _ from 'underscore';
 import { connect } from 'react-redux';
@@ -25,6 +26,7 @@ import { SCHEMA_TYPE } from './utils.js';
 import handleSchema from './schema';
 const GenerateSchema = require('generate-schema/src/schemas/json.js');
 const utils = require('./utils');
+
 
 class jsonSchema extends React.Component {
   constructor(props) {

@@ -50,7 +50,7 @@ const changeValue = (prefix, type, value, change) => {
   change(key, value);
 };
 const changeName = (value, prefix, name, change) => {
-  change(value, prefix, name);
+  change(value, prefix, name);  
 };
 
 const enableRequire = (prefix, name, required, change) => {
@@ -247,9 +247,12 @@ const SchemaObject = (props, context) => {
                             }
                           />
                         }
-                        onChange={e =>
+                        onChange={e =>{
+                          if(data.properties[e.target.value] && typeof data.properties[e.target.value] === 'object'){
+                            return message.error(`The field "${e.target.value}" already exists.`)
+                          }
                           changeName(e.target.value, prefix, name, context.changeNameAction)
-                        }
+                        }}
                         value={name}
                       />
                     </Col>
