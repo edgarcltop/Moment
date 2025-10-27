@@ -1,7 +1,5 @@
-# json-schema-editor-visual
-A json-schema editor of high efficient and easy-to-use, base on React.
-
-![avatar](json-schema-editor-visual.jpg)
+# Moment
+A moment to play  high efficient and easy-to-use, base on React.
 
 ## Usage
 ```
@@ -25,15 +23,5 @@ render(
 
 | name | desc | default |
 | ---- | ----------- | --------- |
-| `lang` | language, support `en_US` or `zh_CN` | en_US 
+| `lang` | language, support `en_US` | en_US 
 
-## SchemaEditor Props
-
-| name | type | default | desc
-| ---- | ----------- | --------- | --------- |
-| `data` | string | null | the data of editor
-| `onChange`| function | null | 
-| `showEditor` | boolean | false | 
-
-## Links
-https://github.com/zyqwst/json-schema-editor-vue
